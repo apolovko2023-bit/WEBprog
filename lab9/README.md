@@ -188,8 +188,7 @@ npx http-server dist/acoustic-watch/browser
 
 https://apolovko2023-bit.github.io/WEBprog/lab9/dist/acoustic-watch/browser/
 
-![GitHub Pages](./screenshots/10-github-pages.png)
-
+![alt text](image-10.png)
 ## Відповіді на контрольні запитання
 
 1. **Що таке Angular?** Фреймворк для створення вебзастосунків на TypeScript. Інтерфейс складається з компонентів, а фреймворк пов'язує дані в коді з HTML-шаблоном і оновлює сторінку при зміні даних.
